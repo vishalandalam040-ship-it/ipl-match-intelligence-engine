@@ -1,0 +1,74 @@
+player_name,team,primary_role,powerplay_bat,middle_anchor,death_finisher,pace_bowl,spin_bowl,wicket_keeper
+Ruturaj Gaikwad,CSK,Captain/Opener,1.0,0.5,0.0,0.0,0.0,0.0
+Sanju Samson,CSK,Top-Order/WK,1.0,0.5,0.0,0.0,0.0,1.0
+Shivam Dube,CSK,Middle Hitter,0.0,1.0,0.5,0.0,0.0,0.0
+Nitish Rana,CSK,Middle Batter,0.0,1.0,0.0,0.0,0.5,0.0
+Kartik Sharma,CSK,Finisher/WK,0.0,0.0,1.0,0.0,0.0,1.0
+Samant Jakhar,CSK,All-Rounder,0.0,0.5,0.5,0.5,0.0,0.0
+Noor Ahmad,CSK,Spin Bowler,0.0,0.0,0.0,0.0,1.0,0.0
+Avesh Khan,CSK,Pace Bowler,0.0,0.0,0.0,1.0,0.0,0.0
+Tushar Deshpande,CSK,Pace Bowler,0.0,0.0,0.0,1.0,0.0,0.0
+Rohit Sharma,MI,Captain/Opener,1.0,0.0,0.0,0.0,0.0,0.0
+Suryakumar Yadav,MI,Middle Batter,0.0,1.0,0.5,0.0,0.0,0.0
+Tilak Varma,MI,Middle Batter,0.0,1.0,0.0,0.0,0.0,0.0
+Mitchell Santner,MI,Spin All-Rounder,0.0,0.5,0.5,0.0,1.0,0.0
+Jasprit Bumrah,MI,Pace Bowler,0.0,0.0,0.0,1.0,0.0,0.0
+Arshdeep Singh,MI,Pace Bowler,0.0,0.0,0.0,1.0,0.0,0.0
+Matheesha Pathirana,MI,Death Pacer,0.0,0.0,0.0,1.0,0.0,0.0
+KL Rahul,DC,Captain/Opener,1.0,0.5,0.0,0.0,0.0,1.0
+Rishabh Pant,DC,Middle/WK,0.0,1.0,0.5,0.0,0.0,1.0
+Tristan Stubbs,DC,Finisher,0.0,0.5,1.0,0.0,0.0,0.0
+David Miller,DC,Finisher,0.0,0.0,1.0,0.0,0.0,0.0
+Axar Patel,DC,Spin All-Rounder,0.0,0.5,0.5,0.0,1.0,0.0
+Mukesh Kumar,DC,Pace Bowler,0.0,0.0,0.0,1.0,0.0,0.0
+Sonny Baker,DC,Pace Bowler,0.0,0.0,0.0,1.0,0.0,0.0
+Shubman Gill,GT,Captain/Opener,1.0,0.5,0.0,0.0,0.0,0.0
+Jos Buttler,GT,Opener/WK,1.0,0.0,0.5,0.0,0.0,1.0
+Sai Sudharsan,GT,Top-Order Anchor,0.5,1.0,0.0,0.0,0.0,0.0
+Rashid Khan,GT,Spin All-Rounder,0.0,0.0,0.5,0.0,1.0,0.0
+Mohammed Siraj,GT,Pace Bowler,0.0,0.0,0.0,1.0,0.0,0.0
+Kagiso Rabada,GT,Pace Bowler,0.0,0.0,0.0,1.0,0.0,0.0
+Harshal Patel,GT,Death Pacer,0.0,0.0,0.0,1.0,0.0,0.0
+Finn Allen,KKR,Opener/WK,1.0,0.0,0.0,0.0,0.0,1.0
+Sunil Narine,KKR,Spin All-Rounder,1.0,0.0,0.0,0.0,1.0,0.0
+Angkrish Raghuvanshi,KKR,Top-Order,0.5,1.0,0.0,0.0,0.0,0.0
+Cameron Green,KKR,Pace All-Rounder,0.0,1.0,0.5,1.0,0.0,0.0
+Ben Stokes,KKR,Pace All-Rounder,0.0,0.5,0.5,1.0,0.0,0.0
+Dan Lawrence,KKR,Middle Batter,0.0,1.0,0.0,0.0,0.5,0.0
+Nehal Wadhera,KKR,Middle/Finisher,0.0,0.5,1.0,0.0,0.0,0.0
+Rinku Singh,KKR,Finisher,0.0,0.5,1.0,0.0,0.0,0.0
+Varun Chakaravarthy,KKR,Spin Bowler,0.0,0.0,0.0,0.0,1.0,0.0
+Aiden Markram,LSG,Top-Order,1.0,0.5,0.0,0.0,0.5,0.0
+Nicholas Pooran,LSG,Middle/WK,0.0,1.0,1.0,0.0,0.0,1.0
+Sam Curran,LSG,Pace All-Rounder,0.0,0.5,0.5,1.0,0.0,0.0
+Kuldeep Yadav,LSG,Spin Bowler,0.0,0.0,0.0,0.0,1.0,0.0
+Mayank Yadav,LSG,Pace Bowler,0.0,0.0,0.0,1.0,0.0,0.0
+Siddharth Joon,LSG,Finisher/All-Rounder,0.0,0.5,1.0,0.5,0.0,0.0
+Priyansh Arya,PBKS,Opener,1.0,0.0,0.0,0.0,0.0,0.0
+Prabhsimran Singh,PBKS,Opener/WK,1.0,0.0,0.0,0.0,0.0,1.0
+Shreyas Iyer,PBKS,Captain/Middle,0.0,1.0,0.0,0.0,0.0,0.0
+Hardik Pandya,PBKS,Pace All-Rounder,0.0,0.5,1.0,1.0,0.0,0.0
+Marcus Stoinis,PBKS,Pace All-Rounder,0.0,0.5,1.0,1.0,0.0,0.0
+Yuzvendra Chahal,PBKS,Spin Bowler,0.0,0.0,0.0,0.0,1.0,0.0
+Trent Boult,PBKS,Pace Bowler,0.0,0.0,0.0,1.0,0.0,0.0
+Yashasvi Jaiswal,RR,Opener,1.0,0.0,0.0,0.0,0.0,0.0
+Vaibhav Sooryavanshi,RR,Opener,1.0,0.0,0.0,0.0,0.0,0.0
+Riyan Parag,RR,Captain/Middle,0.0,1.0,0.5,0.0,0.5,0.0
+Ravindra Jadeja,RR,Spin All-Rounder,0.0,0.5,0.5,0.0,1.0,0.0
+Jofra Archer,RR,Pace Bowler,0.0,0.0,0.0,1.0,0.0,0.0
+Mohammed Shami,RR,Pace Bowler,0.0,0.0,0.0,1.0,0.0,0.0
+Nahid Rana,RR,Pace Bowler,0.0,0.0,0.0,1.0,0.0,0.0
+Virat Kohli,RCB,Opener,1.0,0.5,0.0,0.0,0.0,0.0
+Phil Salt,RCB,Opener/WK,1.0,0.0,0.0,0.0,0.0,1.0
+Rajat Patidar,RCB,Captain/Middle,0.0,1.0,0.0,0.0,0.0,0.0
+Jitesh Sharma,RCB,Finisher/WK,0.0,0.0,1.0,0.0,0.0,1.0
+Krunal Pandya,RCB,Spin All-Rounder,0.0,0.5,0.5,0.0,1.0,0.0
+Josh Hazlewood,RCB,Pace Bowler,0.0,0.0,0.0,1.0,0.0,0.0
+Bhuvneshwar Kumar,RCB,Pace Bowler,0.0,0.0,0.0,1.0,0.0,0.0
+Abhishek Sharma,SRH,Opener,1.0,0.0,0.0,0.0,0.5,0.0
+Ishan Kishan,SRH,Opener/WK,1.0,0.0,0.0,0.0,0.0,1.0
+Heinrich Klaasen,SRH,Middle/WK,0.0,1.0,1.0,0.0,0.0,1.0
+Nitish Kumar Reddy,SRH,Pace All-Rounder,0.0,0.5,0.5,1.0,0.0,0.0
+Pat Cummins,SRH,Captain/Pacer,0.0,0.0,0.5,1.0,0.0,0.0
+T. Natarajan,SRH,Death Pacer,0.0,0.0,0.0,1.0,0.0,0.0
+Bailapudi Yeswanth,SRH,Spin/All-Rounder,0.0,0.0,0.5,0.0,1.0,0.0

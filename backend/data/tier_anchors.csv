@@ -1,0 +1,5 @@
+group_id,label,metric,anchor_1,anchor_2,anchor_3
+death_bowlers_econ,Death Bowlers Economy,Economy (RPO),7.5,9.0,10.5
+powerplay_sr,Powerplay Openers Strike Rate,Strike Rate,125.0,150.0,180.0
+auction_tiers,Auction Price Tiers (Cr),Price (INR Cr),2.0,6.0,18.0
+spin_econ_hp,Middle-Overs Spin Economy,Economy (RPO),6.0,7.5,10.0

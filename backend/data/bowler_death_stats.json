@@ -1,0 +1,147 @@
+{
+  "bowlers": {
+    "Jasprit Bumrah": {
+      "team": "MI",
+      "type": "Pace",
+      "base_death_econ": 6.9
+    },
+    "Matheesha Pathirana": {
+      "team": "MI",
+      "type": "Pace",
+      "base_death_econ": 7.6
+    },
+    "Arshdeep Singh": {
+      "team": "MI",
+      "type": "Pace",
+      "base_death_econ": 8.3
+    },
+    "Avesh Khan": {
+      "team": "CSK",
+      "type": "Pace",
+      "base_death_econ": 8.9
+    },
+    "Tushar Deshpande": {
+      "team": "CSK",
+      "type": "Pace",
+      "base_death_econ": 9.1
+    },
+    "Noor Ahmad": {
+      "team": "CSK",
+      "type": "Spin",
+      "base_death_econ": 7.8
+    },
+    "Mukesh Kumar": {
+      "team": "DC",
+      "type": "Pace",
+      "base_death_econ": 8.8
+    },
+    "Sonny Baker": {
+      "team": "DC",
+      "type": "Pace",
+      "base_death_econ": 8.6
+    },
+    "Rashid Khan": {
+      "team": "GT",
+      "type": "Spin",
+      "base_death_econ": 7.3
+    },
+    "Kagiso Rabada": {
+      "team": "GT",
+      "type": "Pace",
+      "base_death_econ": 8.4
+    },
+    "Harshal Patel": {
+      "team": "GT",
+      "type": "Pace",
+      "base_death_econ": 8.7
+    },
+    "Mohammed Siraj": {
+      "team": "GT",
+      "type": "Pace",
+      "base_death_econ": 9.0
+    },
+    "Sunil Narine": {
+      "team": "KKR",
+      "type": "Spin",
+      "base_death_econ": 7.2
+    },
+    "Varun Chakaravarthy": {
+      "team": "KKR",
+      "type": "Spin",
+      "base_death_econ": 7.9
+    },
+    "Mayank Yadav": {
+      "team": "LSG",
+      "type": "Pace",
+      "base_death_econ": 8.1
+    },
+    "Kuldeep Yadav": {
+      "team": "LSG",
+      "type": "Spin",
+      "base_death_econ": 7.7
+    },
+    "Trent Boult": {
+      "team": "PBKS",
+      "type": "Pace",
+      "base_death_econ": 8.5
+    },
+    "Hardik Pandya": {
+      "team": "PBKS",
+      "type": "Pace",
+      "base_death_econ": 9.2
+    },
+    "Jofra Archer": {
+      "team": "RR",
+      "type": "Pace",
+      "base_death_econ": 8.2
+    },
+    "Mohammed Shami": {
+      "team": "RR",
+      "type": "Pace",
+      "base_death_econ": 8.4
+    },
+    "Nahid Rana": {
+      "team": "RR",
+      "type": "Pace",
+      "base_death_econ": 8.8
+    },
+    "Josh Hazlewood": {
+      "team": "RCB",
+      "type": "Pace",
+      "base_death_econ": 7.8
+    },
+    "Bhuvneshwar Kumar": {
+      "team": "RCB",
+      "type": "Pace",
+      "base_death_econ": 8.5
+    },
+    "Pat Cummins": {
+      "team": "SRH",
+      "type": "Pace",
+      "base_death_econ": 8.6
+    },
+    "T. Natarajan": {
+      "team": "SRH",
+      "type": "Pace",
+      "base_death_econ": 8.3
+    }
+  },
+  "pitch_conditions": {
+    "Dew": {
+      "econ_delta": 0.95,
+      "label": "Wet outfield / skiddy ball"
+    },
+    "Dry": {
+      "econ_delta": -0.55,
+      "label": "Grip & slower-ball assistance"
+    },
+    "Green": {
+      "econ_delta": -0.35,
+      "label": "Seam movement off the deck"
+    },
+    "Neutral": {
+      "econ_delta": 0.0,
+      "label": "Balanced true bounce"
+    }
+  }
+}

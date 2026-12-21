@@ -1,0 +1,11 @@
+match_id,team_a,team_b,venue,innings_1_score,innings_2_score,winner
+101,CSK,MI,"MA Chidambaram Stadium, Chennai",178,172,CSK
+102,MI,RCB,"Wankhede Stadium, Mumbai",196,199,RCB
+103,RCB,KKR,"M. Chinnaswamy Stadium, Bengaluru",204,208,KKR
+104,KKR,SRH,"Eden Gardens, Kolkata",188,181,KKR
+105,SRH,RR,"Rajiv Gandhi Intl. Stadium, Hyderabad",201,194,SRH
+106,RR,GT,"Sawai Mansingh Stadium, Jaipur",176,179,GT
+107,GT,DC,"Narendra Modi Stadium, Ahmedabad",185,171,GT
+108,DC,PBKS,"Arun Jaitley Stadium, Delhi",192,187,DC
+109,PBKS,LSG,"PCA New Stadium, Mullanpur",181,184,LSG
+110,LSG,CSK,"BRSABV Ekana Stadium, Lucknow",168,162,LSG

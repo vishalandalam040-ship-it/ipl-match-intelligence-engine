@@ -1,0 +1,146 @@
+{
+  "teams": {
+    "CSK": {
+      "pp_rr": 8.4,
+      "mid_rr": 8.1,
+      "death_rr": 10.8,
+      "bowl_pp": 7.6,
+      "bowl_mid": 7.4,
+      "bowl_death": 9.8
+    },
+    "MI": {
+      "pp_rr": 8.8,
+      "mid_rr": 8.5,
+      "death_rr": 11.2,
+      "bowl_pp": 8.1,
+      "bowl_mid": 7.9,
+      "bowl_death": 9.5
+    },
+    "RCB": {
+      "pp_rr": 9.1,
+      "mid_rr": 8.6,
+      "death_rr": 11.0,
+      "bowl_pp": 8.7,
+      "bowl_mid": 8.4,
+      "bowl_death": 10.9
+    },
+    "KKR": {
+      "pp_rr": 9.3,
+      "mid_rr": 8.4,
+      "death_rr": 11.4,
+      "bowl_pp": 7.9,
+      "bowl_mid": 7.5,
+      "bowl_death": 9.9
+    },
+    "SRH": {
+      "pp_rr": 9.6,
+      "mid_rr": 8.7,
+      "death_rr": 11.1,
+      "bowl_pp": 8.3,
+      "bowl_mid": 8.1,
+      "bowl_death": 10.4
+    },
+    "RR": {
+      "pp_rr": 8.6,
+      "mid_rr": 8.3,
+      "death_rr": 10.6,
+      "bowl_pp": 7.8,
+      "bowl_mid": 7.6,
+      "bowl_death": 10.1
+    },
+    "GT": {
+      "pp_rr": 8.2,
+      "mid_rr": 8.4,
+      "death_rr": 10.9,
+      "bowl_pp": 7.7,
+      "bowl_mid": 7.5,
+      "bowl_death": 9.6
+    },
+    "DC": {
+      "pp_rr": 8.9,
+      "mid_rr": 8.2,
+      "death_rr": 10.5,
+      "bowl_pp": 8.2,
+      "bowl_mid": 8.0,
+      "bowl_death": 10.3
+    },
+    "PBKS": {
+      "pp_rr": 8.7,
+      "mid_rr": 8.0,
+      "death_rr": 10.7,
+      "bowl_pp": 8.5,
+      "bowl_mid": 8.2,
+      "bowl_death": 10.6
+    },
+    "LSG": {
+      "pp_rr": 8.1,
+      "mid_rr": 7.9,
+      "death_rr": 10.4,
+      "bowl_pp": 7.8,
+      "bowl_mid": 7.7,
+      "bowl_death": 10.0
+    }
+  },
+  "venues": {
+    "MA Chidambaram Stadium, Chennai": {
+      "par_pp": 46.0,
+      "par_mid": 68.0,
+      "par_death": 52.0,
+      "chase_factor": 0.96
+    },
+    "Wankhede Stadium, Mumbai": {
+      "par_pp": 54.0,
+      "par_mid": 76.0,
+      "par_death": 62.0,
+      "chase_factor": 1.05
+    },
+    "M. Chinnaswamy Stadium, Bengaluru": {
+      "par_pp": 56.0,
+      "par_mid": 80.0,
+      "par_death": 66.0,
+      "chase_factor": 1.06
+    },
+    "Eden Gardens, Kolkata": {
+      "par_pp": 52.0,
+      "par_mid": 74.0,
+      "par_death": 58.0,
+      "chase_factor": 1.02
+    },
+    "Rajiv Gandhi Intl. Stadium, Hyderabad": {
+      "par_pp": 53.0,
+      "par_mid": 75.0,
+      "par_death": 59.0,
+      "chase_factor": 1.01
+    },
+    "Sawai Mansingh Stadium, Jaipur": {
+      "par_pp": 48.0,
+      "par_mid": 70.0,
+      "par_death": 54.0,
+      "chase_factor": 0.99
+    },
+    "Narendra Modi Stadium, Ahmedabad": {
+      "par_pp": 50.0,
+      "par_mid": 73.0,
+      "par_death": 57.0,
+      "chase_factor": 1.01
+    },
+    "Arun Jaitley Stadium, Delhi": {
+      "par_pp": 51.0,
+      "par_mid": 74.0,
+      "par_death": 58.0,
+      "chase_factor": 1.03
+    },
+    "PCA New Stadium, Mullanpur": {
+      "par_pp": 49.0,
+      "par_mid": 71.0,
+      "par_death": 55.0,
+      "chase_factor": 1.0
+    },
+    "BRSABV Ekana Stadium, Lucknow": {
+      "par_pp": 44.0,
+      "par_mid": 65.0,
+      "par_death": 49.0,
+      "chase_factor": 0.95
+    }
+  }
+}

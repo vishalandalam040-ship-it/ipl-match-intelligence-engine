@@ -1,0 +1,460 @@
+{
+  "CSK": [
+    {
+      "name": "Ruturaj Gaikwad",
+      "role": "Batter",
+      "phase_tag": "top_order",
+      "impact_weight": 0.42
+    },
+    {
+      "name": "Sanju Samson",
+      "role": "Wicket-Keeper",
+      "phase_tag": "top_order",
+      "impact_weight": 0.38
+    },
+    {
+      "name": "Shivam Dube",
+      "role": "Batter",
+      "phase_tag": "middle",
+      "impact_weight": 0.36
+    },
+    {
+      "name": "Nitish Rana",
+      "role": "Batter",
+      "phase_tag": "middle",
+      "impact_weight": 0.3
+    },
+    {
+      "name": "Kartik Sharma",
+      "role": "Wicket-Keeper",
+      "phase_tag": "finisher",
+      "impact_weight": 0.28
+    },
+    {
+      "name": "Samant Jakhar",
+      "role": "All-Rounder",
+      "phase_tag": "middle",
+      "impact_weight": 0.26
+    },
+    {
+      "name": "Noor Ahmad",
+      "role": "Bowler",
+      "phase_tag": "middle",
+      "impact_weight": 0.39
+    },
+    {
+      "name": "Avesh Khan",
+      "role": "Bowler",
+      "phase_tag": "death",
+      "impact_weight": 0.35
+    },
+    {
+      "name": "Tushar Deshpande",
+      "role": "Bowler",
+      "phase_tag": "powerplay",
+      "impact_weight": 0.32
+    }
+  ],
+  "MI": [
+    {
+      "name": "Rohit Sharma",
+      "role": "Batter",
+      "phase_tag": "top_order",
+      "impact_weight": 0.4
+    },
+    {
+      "name": "Suryakumar Yadav",
+      "role": "Batter",
+      "phase_tag": "middle",
+      "impact_weight": 0.44
+    },
+    {
+      "name": "Tilak Varma",
+      "role": "Batter",
+      "phase_tag": "middle",
+      "impact_weight": 0.35
+    },
+    {
+      "name": "Mitchell Santner",
+      "role": "All-Rounder",
+      "phase_tag": "middle",
+      "impact_weight": 0.34
+    },
+    {
+      "name": "Jasprit Bumrah",
+      "role": "Bowler",
+      "phase_tag": "death",
+      "impact_weight": 0.48
+    },
+    {
+      "name": "Arshdeep Singh",
+      "role": "Bowler",
+      "phase_tag": "powerplay",
+      "impact_weight": 0.38
+    },
+    {
+      "name": "Matheesha Pathirana",
+      "role": "Bowler",
+      "phase_tag": "death",
+      "impact_weight": 0.42
+    }
+  ],
+  "DC": [
+    {
+      "name": "KL Rahul",
+      "role": "Wicket-Keeper",
+      "phase_tag": "top_order",
+      "impact_weight": 0.4
+    },
+    {
+      "name": "Rishabh Pant",
+      "role": "Wicket-Keeper",
+      "phase_tag": "middle",
+      "impact_weight": 0.42
+    },
+    {
+      "name": "Tristan Stubbs",
+      "role": "Batter",
+      "phase_tag": "finisher",
+      "impact_weight": 0.36
+    },
+    {
+      "name": "David Miller",
+      "role": "Batter",
+      "phase_tag": "finisher",
+      "impact_weight": 0.35
+    },
+    {
+      "name": "Axar Patel",
+      "role": "All-Rounder",
+      "phase_tag": "middle",
+      "impact_weight": 0.39
+    },
+    {
+      "name": "Mukesh Kumar",
+      "role": "Bowler",
+      "phase_tag": "death",
+      "impact_weight": 0.34
+    },
+    {
+      "name": "Sonny Baker",
+      "role": "Bowler",
+      "phase_tag": "powerplay",
+      "impact_weight": 0.33
+    }
+  ],
+  "GT": [
+    {
+      "name": "Shubman Gill",
+      "role": "Batter",
+      "phase_tag": "top_order",
+      "impact_weight": 0.42
+    },
+    {
+      "name": "Jos Buttler",
+      "role": "Wicket-Keeper",
+      "phase_tag": "top_order",
+      "impact_weight": 0.41
+    },
+    {
+      "name": "Sai Sudharsan",
+      "role": "Batter",
+      "phase_tag": "middle",
+      "impact_weight": 0.36
+    },
+    {
+      "name": "Rashid Khan",
+      "role": "All-Rounder",
+      "phase_tag": "middle",
+      "impact_weight": 0.46
+    },
+    {
+      "name": "Mohammed Siraj",
+      "role": "Bowler",
+      "phase_tag": "powerplay",
+      "impact_weight": 0.35
+    },
+    {
+      "name": "Kagiso Rabada",
+      "role": "Bowler",
+      "phase_tag": "death",
+      "impact_weight": 0.39
+    },
+    {
+      "name": "Harshal Patel",
+      "role": "Bowler",
+      "phase_tag": "death",
+      "impact_weight": 0.34
+    }
+  ],
+  "KKR": [
+    {
+      "name": "Finn Allen",
+      "role": "Wicket-Keeper",
+      "phase_tag": "top_order",
+      "impact_weight": 0.36
+    },
+    {
+      "name": "Sunil Narine",
+      "role": "All-Rounder",
+      "phase_tag": "powerplay",
+      "impact_weight": 0.45
+    },
+    {
+      "name": "Angkrish Raghuvanshi",
+      "role": "Batter",
+      "phase_tag": "top_order",
+      "impact_weight": 0.32
+    },
+    {
+      "name": "Cameron Green",
+      "role": "All-Rounder",
+      "phase_tag": "middle",
+      "impact_weight": 0.38
+    },
+    {
+      "name": "Ben Stokes",
+      "role": "All-Rounder",
+      "phase_tag": "middle",
+      "impact_weight": 0.36
+    },
+    {
+      "name": "Dan Lawrence",
+      "role": "Batter",
+      "phase_tag": "middle",
+      "impact_weight": 0.28
+    },
+    {
+      "name": "Nehal Wadhera",
+      "role": "Batter",
+      "phase_tag": "finisher",
+      "impact_weight": 0.31
+    },
+    {
+      "name": "Rinku Singh",
+      "role": "Batter",
+      "phase_tag": "finisher",
+      "impact_weight": 0.4
+    },
+    {
+      "name": "Varun Chakaravarthy",
+      "role": "Bowler",
+      "phase_tag": "middle",
+      "impact_weight": 0.41
+    }
+  ],
+  "LSG": [
+    {
+      "name": "Aiden Markram",
+      "role": "Batter",
+      "phase_tag": "top_order",
+      "impact_weight": 0.36
+    },
+    {
+      "name": "Nicholas Pooran",
+      "role": "Wicket-Keeper",
+      "phase_tag": "finisher",
+      "impact_weight": 0.44
+    },
+    {
+      "name": "Sam Curran",
+      "role": "All-Rounder",
+      "phase_tag": "death",
+      "impact_weight": 0.37
+    },
+    {
+      "name": "Kuldeep Yadav",
+      "role": "Bowler",
+      "phase_tag": "middle",
+      "impact_weight": 0.42
+    },
+    {
+      "name": "Mayank Yadav",
+      "role": "Bowler",
+      "phase_tag": "powerplay",
+      "impact_weight": 0.38
+    },
+    {
+      "name": "Siddharth Joon",
+      "role": "All-Rounder",
+      "phase_tag": "finisher",
+      "impact_weight": 0.31
+    }
+  ],
+  "PBKS": [
+    {
+      "name": "Priyansh Arya",
+      "role": "Batter",
+      "phase_tag": "top_order",
+      "impact_weight": 0.34
+    },
+    {
+      "name": "Prabhsimran Singh",
+      "role": "Wicket-Keeper",
+      "phase_tag": "top_order",
+      "impact_weight": 0.35
+    },
+    {
+      "name": "Shreyas Iyer",
+      "role": "Batter",
+      "phase_tag": "middle",
+      "impact_weight": 0.41
+    },
+    {
+      "name": "Hardik Pandya",
+      "role": "All-Rounder",
+      "phase_tag": "finisher",
+      "impact_weight": 0.42
+    },
+    {
+      "name": "Marcus Stoinis",
+      "role": "All-Rounder",
+      "phase_tag": "finisher",
+      "impact_weight": 0.36
+    },
+    {
+      "name": "Yuzvendra Chahal",
+      "role": "Bowler",
+      "phase_tag": "middle",
+      "impact_weight": 0.4
+    },
+    {
+      "name": "Trent Boult",
+      "role": "Bowler",
+      "phase_tag": "powerplay",
+      "impact_weight": 0.39
+    }
+  ],
+  "RR": [
+    {
+      "name": "Yashasvi Jaiswal",
+      "role": "Batter",
+      "phase_tag": "top_order",
+      "impact_weight": 0.43
+    },
+    {
+      "name": "Vaibhav Sooryavanshi",
+      "role": "Batter",
+      "phase_tag": "top_order",
+      "impact_weight": 0.32
+    },
+    {
+      "name": "Riyan Parag",
+      "role": "Batter",
+      "phase_tag": "middle",
+      "impact_weight": 0.38
+    },
+    {
+      "name": "Ravindra Jadeja",
+      "role": "All-Rounder",
+      "phase_tag": "middle",
+      "impact_weight": 0.39
+    },
+    {
+      "name": "Jofra Archer",
+      "role": "Bowler",
+      "phase_tag": "death",
+      "impact_weight": 0.41
+    },
+    {
+      "name": "Mohammed Shami",
+      "role": "Bowler",
+      "phase_tag": "powerplay",
+      "impact_weight": 0.4
+    },
+    {
+      "name": "Nahid Rana",
+      "role": "Bowler",
+      "phase_tag": "death",
+      "impact_weight": 0.34
+    }
+  ],
+  "RCB": [
+    {
+      "name": "Virat Kohli",
+      "role": "Batter",
+      "phase_tag": "top_order",
+      "impact_weight": 0.44
+    },
+    {
+      "name": "Phil Salt",
+      "role": "Wicket-Keeper",
+      "phase_tag": "top_order",
+      "impact_weight": 0.39
+    },
+    {
+      "name": "Rajat Patidar",
+      "role": "Batter",
+      "phase_tag": "middle",
+      "impact_weight": 0.38
+    },
+    {
+      "name": "Jitesh Sharma",
+      "role": "Wicket-Keeper",
+      "phase_tag": "finisher",
+      "impact_weight": 0.33
+    },
+    {
+      "name": "Krunal Pandya",
+      "role": "All-Rounder",
+      "phase_tag": "middle",
+      "impact_weight": 0.35
+    },
+    {
+      "name": "Josh Hazlewood",
+      "role": "Bowler",
+      "phase_tag": "powerplay",
+      "impact_weight": 0.42
+    },
+    {
+      "name": "Bhuvneshwar Kumar",
+      "role": "Bowler",
+      "phase_tag": "death",
+      "impact_weight": 0.36
+    }
+  ],
+  "SRH": [
+    {
+      "name": "Abhishek Sharma",
+      "role": "Batter",
+      "phase_tag": "top_order",
+      "impact_weight": 0.42
+    },
+    {
+      "name": "Ishan Kishan",
+      "role": "Wicket-Keeper",
+      "phase_tag": "top_order",
+      "impact_weight": 0.38
+    },
+    {
+      "name": "Heinrich Klaasen",
+      "role": "Wicket-Keeper",
+      "phase_tag": "middle",
+      "impact_weight": 0.45
+    },
+    {
+      "name": "Nitish Kumar Reddy",
+      "role": "All-Rounder",
+      "phase_tag": "middle",
+      "impact_weight": 0.35
+    },
+    {
+      "name": "Pat Cummins",
+      "role": "Bowler",
+      "phase_tag": "death",
+      "impact_weight": 0.41
+    },
+    {
+      "name": "T. Natarajan",
+      "role": "Bowler",
+      "phase_tag": "death",
+      "impact_weight": 0.38
+    },
+    {
+      "name": "Bailapudi Yeswanth",
+      "role": "All-Rounder",
+      "phase_tag": "finisher",
+      "impact_weight": 0.29
+    }
+  ]
+}
